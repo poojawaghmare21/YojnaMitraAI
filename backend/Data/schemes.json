@@ -1,0 +1,136 @@
+[
+  {
+    "name": "Post Matric Scholarship",
+    "category": "Student",
+    "max_income": 250000,
+    "benefit": "Financial assistance",
+    "beneficiaries": 850000
+},
+{
+    "name": "EBC Scholarship",
+    "category": "Student",
+    "max_income": 800000,
+    "benefit": "Fee reimbursement",
+    "beneficiaries": 650000
+},
+{
+    "name": "PM Kisan",
+    "category": "Farmer",
+    "max_income": 1000000,
+    "benefit": "Income support",
+    "beneficiaries": 1200000
+},
+{
+    "name": "Beti Bachao Beti Padhao",
+    "max_income": 500000,
+    "category": "Women / Girl Child",
+    "benefit": "Support for girl child education and empowerment programs",
+    "beneficiaries": 750000
+},
+{
+    "name": "Ujjwala Yojana",
+    "max_income": 300000,
+    "category": "Women / BPL Families",
+    "benefit": "Free LPG connection for women from low-income families",
+    "beneficiaries": 1500000
+},
+{
+    "name": "Mahila Samman Savings Certificate",
+    "max_income": 0,
+    "category": "Women",
+    "benefit": "Safe savings scheme with attractive interest for women",
+    "beneficiaries": 500000
+},
+{
+    "name": "Stand Up India Scheme",
+    "max_income": 1000000,
+    "category": "Women / SC-ST Entrepreneurs",
+    "benefit": "Bank loans from ₹10 lakh to ₹1 crore for business startups",
+    "beneficiaries": 350000
+},
+{
+    "name": "Pradhan Mantri Matru Vandana Yojana",
+    "max_income": 500000,
+    "category": "Pregnant Women / Mothers",
+    "benefit": "Financial support for first child nutrition and maternity care",
+    "beneficiaries": 900000
+},
+{
+    "name": "Ayushman Bharat Health Scheme",
+    "max_income": 500000,
+    "category": "Health",
+    "benefit": "Up to ₹5 lakh free health insurance per family per year",
+    "beneficiaries": 2500000
+},
+{
+    "name": "Jan Aushadhi Yojana",
+    "max_income": 500000,
+    "category": "Health",
+    "benefit": "Affordable generic medicines at government stores",
+    "beneficiaries": 1800000
+},
+{
+    "name": "Employee State Insurance (ESI)",
+    "max_income": 21000,
+    "category": "Health",
+    "benefit": "Medical care + cash benefits during sickness",
+    "beneficiaries": 600000
+},
+{
+    "name": "Pradhan Mantri Jan Dhan Yojana",
+    "max_income": 0,
+    "category": "All Citizens",
+    "benefit": "Zero balance bank account + insurance + financial inclusion",
+    "beneficiaries": 3000000
+},
+{
+    "name": "Mudra Loan Scheme",
+    "max_income": 1000000,
+    "category": "Small Business Owners / Women Entrepreneurs",
+    "benefit": "Collateral-free loans up to ₹10 lakh for business",
+    "beneficiaries": 950000
+},
+{
+    "name": "Sukanya Samriddhi Yojana",
+    "max_income": 500000,
+    "category": "Girl Child",
+    "benefit": "High interest savings scheme for girl child education and marriage",
+    "beneficiaries": 1100000
+},
+{
+    "name": "Atal Pension Yojana",
+    "max_income": 0,
+    "category": "Unorganized Sector Workers",
+    "benefit": "Guaranteed monthly pension after retirement",
+    "beneficiaries": 1400000
+},
+
+ {
+  "name": "PM Internship Scheme",
+  "category": "Student",
+  "max_income": 800000,
+  "benefit": "Internship opportunities and skill development",
+  "beneficiaries": 500000
+},
+{
+  "name": "PM Vishwakarma",
+  "category": "Women",
+  "max_income": 300000,
+  "benefit": "Financial assistance and skill training for artisans",
+  "beneficiaries": 1200000
+},
+{
+  "name": "Namo Drone Didi",
+  "category": "Women",
+  "max_income": 500000,
+  "benefit": "Drone training and livelihood support",
+  "beneficiaries": 250000
+},
+{
+  "name": "Lakhpati Didi",
+  "category": "Women",
+  "max_income": 500000,
+  "benefit": "Women empowerment and income generation support",
+  "beneficiaries": 800000
+}
+]

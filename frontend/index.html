@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YojnaMitraAI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>🤖 YojnaMitraAI</h1>
+        <p>Smart Government Schemes AI Assistant</p>
+    </div>
+    
+    <div class="main">
+
+         <div class="left-panel"> 
+
+            <div class="dashboard">
+
+             <div class="stat-card">
+                <h3>📋 Total Schemes</h3>
+                <p>15</p>
+             </div>
+
+             <div class="stat-card"
+                onclick="quickMsg('student schemes')">
+                <h3>🎓 Student</h3>
+                <p>3</p>
+             </div>
+
+             <div class="stat-card"
+                onclick="quickMsg('women schemes')">
+                <h3>👩 Women</h3>
+                <p>9</p>
+             </div>
+
+             <div class="stat-card"
+                onclick="quickMsg('health schemes')">
+                <h3>🏥 Health</h3>
+                <p>3</p>
+             </div>
+
+             <div class="stat-card">
+               <h3>👥 Beneficiaries</h3>
+               <p>16M+</p>
+             </div>
+    
+            </div>
+
+    <div class="eligibility-box">
+
+    <h3>🎯 Check Eligibility</h3>
+
+    <select id="category">
+        <option value="Student">Student</option>
+        <option value="Farmer">Farmer</option>
+        <option value="Women">Women</option>
+        <option value="Health">Health</option>
+    </select>
+
+    <input type="number" 
+    id="income" 
+    placeholder="Enter annual income">
+
+    <button onclick="checkEligibility()">
+        Check Eligibility
+    </button>
+    </div>
+
+    <div class="featured-schemes">
+
+    <h3>⭐ Featured Schemes</h3>
+
+    <div class="featured-card" onclick="quickMsg('pm kisan')">🚜 PM Kisan</div>
+
+    <div class="featured-card" onclick="quickMsg('ayushman bharat')">🏥 Ayushman Bharat</div>
+
+    <div class="featured-card" onclick="quickMsg('post matric scholarship')">🎓 Post Matric Scholarship</div>
+
+    <div class="featured-card" onclick="quickMsg('sukanya samriddhi yojana')">👧 Sukanya Samriddhi</div>
+
+    </div>
+
+    <div class="latest-schemes">
+
+    <h3>🆕 Latest Schemes</h3>
+
+    <div class="latest-card"
+        onclick="quickMsg('PM internship scheme')">
+        💼 PM Internship Scheme
+    </div>
+
+    <div class="latest-card"
+        onclick="quickMsg('pm vishwakarma')">
+        🛠 PM Vishwakarma
+    </div>
+
+    <div class="latest-card"
+        onclick="quickMsg('namo drone didi')">
+        🚁 Namo Drone Didi
+    </div>
+
+    <div class="latest-card"
+        onclick="quickMsg('lakhpati didi')">
+    💰 Lakhpati Didi
+    </div>
+
+    </div>
+
+    <div class="recommendation-card">
+    
+    <div class="recommendation-header">
+    <h3>🤖 AI Recommendation</h3>
+
+    <span class="ai-badge">SMART AI</span>
+    </div>
+
+    <div class="recommended-scheme">
+
+        <span>⭐ Recommended Scheme</span>
+
+        <h2 id="aiRecommendation">
+            Waiting for recommendation...
+        </h2>
+
+        <p id="matchScore">
+            Match Score: --
+        </p>
+
+    </div>
+
+    </div>
+    </div>
+
+    <div class="right-panel">
+
+    <div class="assistant-header">
+    🤖 YojnaMitra AI Assistant
+    <span>Online</span>
+    </div>
+
+    <div id="chatbox"></div>
+
+    <div class="buttons">
+    <button onclick="quickMsg('student schemes')">Student</button>
+    <button onclick="quickMsg('farmer schemes')">Farmer</button>
+    <button onclick="quickMsg('women schemes')">Women</button>
+    <button onclick="quickMsg('health schemes')">Health</button>
+    </div>
+
+    <div class="input-area">
+        <input type="text" id="msg" placeholder="Ask about schemes...">
+        <button onclick="sendMsg()">Send</button>
+        <button onclick="startVoice()">🎤 Speak</button>
+    </div>
+
+</div>
+</div>
+</div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>   
