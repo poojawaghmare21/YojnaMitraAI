@@ -16,7 +16,7 @@ app.add_middleware(
 )
 # Load schemes safely
 base_dir = os.path.dirname(__file__)
-file_path = os.path.join(base_dir, "data", "schemes.json")
+file_path = os.path.join(base_dir, "Data", "schemes.json")
 
 with open(file_path, "r") as f:
     schemes = json.load(f)
